@@ -4,7 +4,7 @@ Równia pochyła to jedna z maszyn prostych tworzona za pomocą dwóch płaszczy
 
 ## Zakres działań programu
 
-Program przedstawia równie pochyłą na bazie trójkąta, która jest charakteryzowana parametrami tj: długość, kąt nachylenia od płaszczyzny poziomej oraz tarcie. Umieszczony na niej blok posiada swoją masę. Na cały układ działa również siła grawitacji, która może ulec zmianie.
+Program przedstawia równie pochyłą na bazie trójkąta, która jest charakteryzowana parametrami tj.: długość, kąt nachylenia od płaszczyzny poziomej oraz tarcie. Umieszczony na niej blok posiada swoją masę. Na cały układ działa również siła grawitacji, która może ulec zmianie.
 
 W prawym górnym rogu są dodatkowo wyświetlane przydatne informacje o układzie tj.:
 
@@ -22,7 +22,7 @@ W prawym górnym rogu są dodatkowo wyświetlane przydatne informacje o układzi
 
 ## Funkcjonalność programu
 
-Wszystkie parametry dotyczące równi oraz obiektu można edytować suwakami na ekranie głównym. Żadna z wartości tj.: masa, natężenie pola grawitacyjnego, kąt równi, współczynnik tarcia oraz dystans nie mogą być mniejsze od 0. Kąt równi dodatkowo nie może przekroczyć wartości 90°.
+Wszystkie parametry dotyczące równi oraz obiektu tj.: masa, natężenie pola grawitacyjnego, kąt równi, współczynnik tarcia oraz dystans, można edytować suwakami na ekranie głównym.
 
 Obiekt po zsunięciu się z równi zostaje zatrzymany, można go przywrócić ponownie na początek równi pochyłej, należy wówczas skorzystać z przycisku **Przenieś na górę**.
 
@@ -31,3 +31,13 @@ Wektory sił oraz czas są skalowalne. Za pomocą suwaka w **Opcje** > **Skala w
 Środowisko można skalować za pomocą kółka myszy. Przekręcenie kółka w górę powoduje przybliżenie, a w dół oddalenie.
 
 Cały widok układu można przesuwać poprzez naciśnięcie i przytrzymanie lewego przycisku myszy wraz z przesuwaniem kursora.
+
+### Ograniczenia
+
+| Parametr | Zakres od | Zakres do | Dokładność |
+| --- | --- | --- | --- |
+| Masa obiektu | 0.01 kg | 65 536 kg | 0.01 kg |
+| Przyspieszenie grawitacyjne | 0.1 m/s² | 256 m/s² | 0.1 m/s² |
+| Kąt nachylenia równi | 0° | 90° | 0.1° |
+| Współczynnik tarcia | 0 | 100 | 0.01 |
+| Droga pokonywana przez blok | 0.001 m | 4 096 m | 0.001 m |
