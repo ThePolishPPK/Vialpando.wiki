@@ -8,6 +8,8 @@ Program przedstawia zachowanie bloczku umieszczonego na podłożu oraz połączo
 
 ## Funkcjonalność programu
 
+Blok w każdym momencie można "złapać" kursorem myszy poprzez naciśnięcie lewego przycisku na niego. Taki blok można przesuwać w prawo lub lewo do momentu osiągnięcia limitu długości sprężyny, lub jej początku.
+
 Parametry programu, jakie można modyfikować to:
 
 - Ilość zwojów sprężyny
