@@ -1,6 +1,6 @@
 # Igły pola elektrycznego
 
-Natężenie pola elektrycznego pozwala określić jak duża siła na ciało z określonym ładunkiem elektrycznym.
+Natężenie pola elektrycznego pozwala określić jak duża siła elektrostatyczna, działa na ciało z określonym ładunkiem.
 
 ## Zakres działań programu
 
