@@ -55,10 +55,10 @@ Jednostka *sim(s) / s* to współczynnik czasu symulowanego do rzeczywistego. Pr
 
 | Parametr | Zakres od | Zakres do | Dokładność |
 | --- | --- | --- | --- |
-| Masa | 0.001 kg | 10³⁰ kg | 5 cyfr znaczących |
-| Promień | 0.001 m | 10⁷ m | 0.001 m |
+| Masa | 0.001 kg | 1\*10³⁰ kg | 5 cyfr znaczących |
+| Promień | 0.001 m | 1\*10⁷ m | 0.001 m |
 | Prędkość √X²+Y² | 0 m/s | 299 792 458 m/s | 0.00001 m/s |
-| Pozycja X i Y | - 4 * 10⁸ m | 4 * 10⁸ m | ∞ m |
+| Pozycja X i Y | - 4\*10⁸ m | 4\*10⁸ m | ∞ m |
 
 #### Wektory
 
